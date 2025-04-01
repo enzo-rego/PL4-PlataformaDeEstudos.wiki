@@ -2,7 +2,7 @@
 
 1. Apresentação do Projeto
 
-A plataforma online de estudos para vestibulares tem como objetivo oferecer um ambiente completo e interativo para auxiliar estudantes na preparação para os principais exames do país. O sistema fornecerá conteúdo atualizado, simulados, videoaulas e ferramentas de monitoramento de desempenho, permitindo que os alunos otimizem seus estudos com base em suas necessidades individuais.
+A plataforma online de estudos para vestibulares (PEV) tem como objetivo oferecer um ambiente completo e interativo para auxiliar estudantes na preparação para os principais exames do país. O sistema fornecerá conteúdo atualizado, simulados, videoaulas e ferramentas de monitoramento de desempenho, permitindo que os alunos otimizem seus estudos com base em suas necessidades individuais.
 
 2. Entendimento do Negócio
 
